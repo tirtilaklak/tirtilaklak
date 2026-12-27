@@ -1,0 +1,21 @@
+# Musa Emin Ozdem
+
+I study how to evaluate AI agents when an apparently successful result leaves an important question open.
+
+### [SRE and incident diagnosis](https://sciencetostartup.com/research/sre-incident-diagnosis/)
+
+Two hotel problems account for 39 of 63 joint passes in SREGym’s New group. The remaining eleven tell a different story. This exploratory analysis places bounds on what the public results can establish. The working draft discloses AI assistance and is pending author review.
+
+[Reproduce the analysis](https://github.com/tirtilaklak/sre-incident-diagnosis) · [Derived dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds) · [Make a rollout decision](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/) · [The next twenty customers](https://musaeminozdem.com/writing/the-next-twenty-customers)
+
+### [Long-horizon coding](https://sciencetostartup.com/research/when-the-pass-count-holds/)
+
+A coding agent can pass the same number of tests on successive attempts while different tests fail. Which changes would a reviewer miss by looking only at the total?
+
+[Paper](https://doi.org/10.5281/zenodo.25675714) · [Code](https://github.com/tirtilaklak/long-horizon-coding) · [Data](https://huggingface.co/datasets/muse26/swe-ci-test-transitions) · [The 85th test](https://musaeminozdem.com/writing/which-test-failed)
+
+### Replication
+
+I welcome a counterexample to the [checkout exercise](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/decision). Identify a signal available before the replay that separates a one-time backlog from client retries. Please share the signal and timing in a [repository issue](https://github.com/tirtilaklak/sre-incident-diagnosis/issues) using synthetic or redacted details.
+
+[Writing](https://musaeminozdem.com/writing) · [ScienceToStartup](https://sciencetostartup.com/research/) · [ORCID 0009-0002-9130-9101](https://orcid.org/0009-0002-9130-9101)
