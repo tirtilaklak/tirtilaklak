@@ -2,6 +2,12 @@
 
 I study how to evaluate AI agents when an apparently successful result leaves an important question open.
 
+### [Recursive self-improvement](https://sciencetostartup.com/research/recursive-self-improvement/)
+
+RSIBench stopped nine proposals after one attempt per task. What if the controller had used another saved attempt as the comparison? The published scores allow two very different answers. All nine could have continued, or every decision could have stayed the same. The [working paper](https://doi.org/10.5281/zenodo.25705642) shows how both are possible and what evidence would establish a missed improvement.
+
+[Reproduce the analysis](https://github.com/tirtilaklak/rsibench-first-attempt) · [Dataset](https://huggingface.co/datasets/muse26/rsibench-first-attempt) · [Choose where to spend 30 attempts](https://sciencetostartup.com/research/recursive-self-improvement/demo/) · [The first column](https://musaeminozdem.com/writing/the-first-column)
+
 ### [SRE and incident diagnosis](https://sciencetostartup.com/research/sre-incident-diagnosis/)
 
 Two hotel problems account for 39 of 63 joint passes in SREGym’s New group. The remaining eleven tell a different story. This exploratory analysis places bounds on what the public results can establish. In [version 1.1 of the working paper](https://doi.org/10.5281/zenodo.25703136), I compare all 78 pairs of faults and examine two later submissions separately. I reviewed the revision before publication. Page 12 describes how AI assisted the work. The paper has not been peer reviewed.
