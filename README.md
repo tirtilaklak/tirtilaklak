@@ -2,6 +2,12 @@
 
 I study how to evaluate AI agents when an apparently successful result leaves an important question open.
 
+### [Scientific discovery](https://sciencetostartup.com/research/scientific-discovery/)
+
+Two graders agreed on 1,147 of 1,200 reports from one quantum sensing experiment. Seven disagreements reversed the order of two AI systems at low reasoning effort. The [technical report](https://sciencetostartup.com/research/scientific-discovery/paper.pdf) identifies which comparisons survive every resolution of disputed grades when agreements stay fixed. I directed the project. Codex performed the analysis and drafted the report using the records released by Isogawa and colleagues.
+
+[Reproduce the analysis](https://github.com/tirtilaklak/scientific-discovery) · [Paired grades](https://huggingface.co/datasets/muse26/ramsey-checkpoint-grades) · [Try the decision](https://sciencetostartup.com/research/scientific-discovery/demo/) · [Five papers left to mark](https://musaeminozdem.com/writing/five-papers-left-to-mark)
+
 ### [Recursive self-improvement](https://sciencetostartup.com/research/recursive-self-improvement/)
 
 RSIBench stopped nine proposals after one attempt per task. What if the controller had used another saved attempt as the comparison? The published scores allow two very different answers. All nine could have continued, or every decision could have stayed the same. The [working paper](https://doi.org/10.5281/zenodo.25705642) shows how both are possible and what evidence would establish a missed improvement.
