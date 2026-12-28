@@ -4,7 +4,9 @@ I study how to evaluate AI agents when an apparently successful result leaves an
 
 ### [Scientific discovery](https://sciencetostartup.com/research/scientific-discovery/)
 
-Two graders agreed on 1,147 of 1,200 reports from one quantum sensing experiment. Seven disagreements reversed the order of two AI systems at low reasoning effort. The [technical report](https://doi.org/10.5281/zenodo.25706643) identifies which comparisons survive every resolution of disputed grades when agreements stay fixed. One later reviewer disagreed with both graders twice. I directed the project and reviewed the interpretation. Codex performed the analysis and drafted the report using the records released by Isogawa and colleagues.
+Two graders agreed on 1,147 of 1,200 replies in a quantum sensing experiment. Seven disputed grades still reversed the order of two AI systems. The [expanded report](https://doi.org/10.5281/zenodo.25707672) shows why the unit of review matters. Eleven of twelve comparisons keep a strict lead if a lab chooses one grader per checkpoint. Ten do if the lab reviews each disputed reply separately. Both calculations hold agreed grades fixed. A later human reviewer disagreed with both graders twice.
+
+I directed the project and reviewed the original interpretation. OpenAI Codex analyzed the records released by Isogawa and colleagues and drafted both editions.
 
 [Reproduce the analysis](https://github.com/tirtilaklak/scientific-discovery) · [Paired grades](https://huggingface.co/datasets/muse26/ramsey-checkpoint-grades) · [Try the decision](https://sciencetostartup.com/research/scientific-discovery/demo/) · [Five papers left to mark](https://musaeminozdem.com/writing/five-papers-left-to-mark)
 
