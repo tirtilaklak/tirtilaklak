@@ -4,7 +4,7 @@ I study how to evaluate AI agents when an apparently successful result leaves an
 
 ### [SRE and incident diagnosis](https://sciencetostartup.com/research/sre-incident-diagnosis/)
 
-Two hotel problems account for 39 of 63 joint passes in SREGym’s New group. The remaining eleven tell a different story. This exploratory analysis places bounds on what the public results can establish. I reviewed the [working paper](https://doi.org/10.5281/zenodo.25697234) before publication on Zenodo. Version 1.0 explains how AI assisted the analysis. The paper has not been peer reviewed.
+Two hotel problems account for 39 of 63 joint passes in SREGym’s New group. The remaining eleven tell a different story. This exploratory analysis places bounds on what the public results can establish. In [version 1.1 of the working paper](https://doi.org/10.5281/zenodo.25703136), I compare all 78 pairs of faults and examine two later submissions separately. I reviewed the revision before publication. Page 12 describes how AI assisted the work. The paper has not been peer reviewed.
 
 [Reproduce the analysis](https://github.com/tirtilaklak/sre-incident-diagnosis) · [Derived dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds) · [Make a rollout decision](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/) · [The next twenty customers](https://musaeminozdem.com/writing/the-next-twenty-customers)
 
