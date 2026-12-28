@@ -12,7 +12,7 @@ I directed the project and reviewed the original interpretation. OpenAI Codex an
 
 ### [Recursive self-improvement](https://sciencetostartup.com/research/recursive-self-improvement/)
 
-RSIBench stopped nine proposals after one attempt per task. What if the controller had used another saved attempt as the comparison? The published scores allow two very different answers. All nine could have continued, or every decision could have stayed the same. The [working paper](https://doi.org/10.5281/zenodo.25705642) shows how both are possible and what evidence would establish a missed improvement.
+RSIBench stopped nine proposals after one attempt per task. Could a different comparison have kept them in the running? Suppose the same 15 tasks always return a pass or a fail, the search history stays fixed and the screen stops a proposal exactly when it loses at least three paired comparisons. Then either alternative column could reopen all nine tests or none. The [revised working paper](https://doi.org/10.5281/zenodo.25708582) shows why we still need the missing results to tell whether a good change slipped through.
 
 [Reproduce the analysis](https://github.com/tirtilaklak/rsibench-first-attempt) · [Dataset](https://huggingface.co/datasets/muse26/rsibench-first-attempt) · [Choose where to spend 30 attempts](https://sciencetostartup.com/research/recursive-self-improvement/demo/) · [The first column](https://musaeminozdem.com/writing/the-first-column)
 
