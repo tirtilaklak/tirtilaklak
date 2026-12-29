@@ -2,6 +2,16 @@
 
 I study how to evaluate AI agents when an apparently successful result leaves an important question open.
 
+### [Multimodal agents](https://sciencetostartup.com/research/multimodal-agents/)
+
+A walker asks for a shoe repair shop instead of a bookshop. By the time the call ends, the walker has closed 72% of the distance to the bookshop and 46% of the distance to the shoe repair shop. [Which destination counts?](https://sciencetostartup.com/research/multimodal-agents/demo/)
+
+In 57 DuplexWorld-Omni walks with a recorded change of plan, using the revised stop to measure progress changed six task scores. All eight walks that earned separate credit for reaching the revised stop failed both task calculations. A reviewer who kept only successful walks would lose every one of those examples.
+
+Bhosale and colleagues released the benchmark and recordings. I commissioned this study. OpenAI Codex agents carried out the analysis and drafted the report. The [proposed comparison](https://github.com/duplexworld/duplexworld-benchmark/pull/1) preserves the published grading default.
+
+[Paper](https://doi.org/10.5281/zenodo.25740065) · [Reproduce the analysis](https://github.com/tirtilaklak/multimodal-agents) · [Walking records](https://huggingface.co/datasets/muse26/walking-destinations)
+
 ### [Computer use](https://sciencetostartup.com/research/computer-use/)
 
 Suppose two reviewers want different examples of a browser agent doing the same job. On [task 090](https://sciencetostartup.com/research/computer-use/demo/#inspect/090/two), two model names earned full credit. Open either folder and you get the same 95 files.
