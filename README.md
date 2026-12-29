@@ -2,6 +2,16 @@
 
 I study how to evaluate AI agents when an apparently successful result leaves an important question open.
 
+### [Computer use](https://sciencetostartup.com/research/computer-use/)
+
+Suppose two reviewers want different examples of a browser agent doing the same job. On [task 090](https://sciencetostartup.com/research/computer-use/demo/#inspect/090/two), two model names earned full credit. Open either folder and you get the same 95 files.
+
+I counted two examples only when I could point to two distinct episodes. Of 300 WebArena-Pro tasks, 154 have at least one published success. For a second example, 121 tasks qualify by model name and 114 by episode. A pass tells us the benchmark accepted the result. We still need evidence that the agent did what the user asked.
+
+The WebArena-Pro team documented the shared runs. I chose the comparison and verified the code, figures and underlying records. OpenAI Codex agents ran the analysis and drafted the report.
+
+[Paper](https://doi.org/10.5281/zenodo.25735850) · [Reproduce the analysis](https://github.com/tirtilaklak/computer-use) · [Task counts](https://huggingface.co/datasets/muse26/browser-task-coverage) · [Calendar evaluation issue](https://github.com/google-research/android_world/issues/409)
+
 ### [Scientific discovery](https://sciencetostartup.com/research/scientific-discovery/)
 
 Two graders agreed on 1,147 of 1,200 replies from a quantum sensing experiment. Seven disputed grades still put two AI assistants in opposite orders. In the [corrected report](https://doi.org/10.5281/zenodo.25724697), I chose one grader for both assistants at each checkpoint so they face the same standard. Eleven of twelve leads survive that rule. Ten survive if the lab settles each dispute separately. Both counts hold agreements fixed.
