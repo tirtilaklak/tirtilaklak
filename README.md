@@ -4,13 +4,28 @@ I study how to evaluate AI agents when an apparently successful result leaves an
 
 [Research papers and data](https://sciencetostartup.com/research/) · [ORCID](https://orcid.org/0009-0002-9130-9101) · [Semantic Scholar](https://www.semanticscholar.org/author/Musa-Emin-Ozdem/2605993567)
 
+### [What a passing score leaves out](https://sciencetostartup.com/research/agent-evaluation/)
+
+A reset test fails just as a switch test starts passing. The count stays at 595. These eight studies ask which records a reviewer needs before making a decision. [Author contributions](https://sciencetostartup.com/research/agent-evaluation/musa-emin-ozdem/) · [Study records](https://sciencetostartup.com/research/agent-evaluation/studies.json)
+
+| Benchmark or dataset | Archived paper | Reproduce the follow-up |
+| --- | --- | --- |
+| [SWE-CI](https://sciencetostartup.com/research/when-the-pass-count-holds/) | [zenodo.25675714](https://doi.org/10.5281/zenodo.25675714) | [What changed in two reports with 595 passes](https://github.com/tirtilaklak/long-horizon-coding/tree/main/followup) |
+| [SREGym](https://sciencetostartup.com/research/sre-incident-diagnosis/) | [zenodo.25703136](https://doi.org/10.5281/zenodo.25703136) | [What the operator knew before the replay](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/followup) |
+| [RSIBench](https://sciencetostartup.com/research/recursive-self-improvement/) | [zenodo.25708582](https://doi.org/10.5281/zenodo.25708582) | [How a proposal can clear the screen and still lose](https://github.com/tirtilaklak/rsibench-first-attempt/tree/main/followup) |
+| [Ramsey checkpoints](https://sciencetostartup.com/research/scientific-discovery/) | [zenodo.25724697](https://doi.org/10.5281/zenodo.25724697) | [A masked review packet and uncertainty in the margins](https://github.com/tirtilaklak/scientific-discovery/tree/main/followup) |
+| [WebArena-Pro](https://sciencetostartup.com/research/computer-use/) | [zenodo.25735850](https://doi.org/10.5281/zenodo.25735850) | [How many tasks have two distinct successful recordings?](https://github.com/tirtilaklak/computer-use/tree/main/followup) |
+| [DuplexWorld-Omni](https://sciencetostartup.com/research/multimodal-agents/) | [zenodo.25740065](https://doi.org/10.5281/zenodo.25740065) | [Six walks where the destination changes the verdict](https://github.com/tirtilaklak/multimodal-agents/tree/main/followup) |
+| [DivEMT and QE4PE](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) | [zenodo.25777078](https://doi.org/10.5281/zenodo.25777078) | [Which rule wins when the clock changes?](https://github.com/tirtilaklak/knowledge-work/tree/main/followup) |
+| [MMLU-Pro debate](https://sciencetostartup.com/research/multi-agent-calibration/) | [zenodo.25777504](https://doi.org/10.5281/zenodo.25777504) | [Two histories behind the same review flag](https://github.com/tirtilaklak/multi-agent-calibration/tree/main/followup) |
+
 ### [Multi-agent dynamics and calibration](https://sciencetostartup.com/research/multi-agent-calibration/)
 
-A team of AI agents leaves 145 Chemistry questions for review. Only 120 could still be waiting. What happened to the other 25?
+The final check flags 145 Chemistry questions. If both tables describe the same debates, at most 120 of those questions could still be waiting. At least 25 would already have closed under the earlier stopping rule.
 
 I checked the denominators in Wang and colleagues’ [study of multi-agent debate](https://doi.org/10.18653/2026.emnlp-main.830). Across eight subjects, at least 89 of 1,577 final flags concern cases that would already have closed under an earlier stopping rule. The [interactive comparison](https://sciencetostartup.com/research/multi-agent-calibration/demo/) shows how much we can tell without the individual histories.
 
-I directed the study and reviewed the calculations and their interpretation. OpenAI Codex agents developed the analysis, prepared and tested the code, and drafted the report.
+I checked the Chemistry overlap and reviewed how the two stopping policies differ. OpenAI Codex agents proposed and checked the calculation. They wrote the software and report.
 
 [Paper](https://doi.org/10.5281/zenodo.25777504) · [Code](https://github.com/tirtilaklak/multi-agent-calibration) · [Tables](https://huggingface.co/datasets/muse26/debate-review-queues) · [MMLU-Pro contribution](https://github.com/TIGER-AI-Lab/MMLU-Pro/pull/90)
 
@@ -20,9 +35,9 @@ I directed the study and reviewed the calculations and their interpretation. Ope
 
 A translator sent back [four sentences without a change](https://musaeminozdem.com/writing/four-sentences-no-changes). The clock recorded 230 seconds. How should a manager divide a known total among documents when the only clues are their lengths and the edits?
 
-I compared both rules with the time recorded in two translation studies. Edits came closer in DivEMT. Words came closer in QE4PE until I changed [which clock to use](https://sciencetostartup.com/research/economically-valuable-knowledge-work/demo/). Giving each rule half the weight reduced the pooled discrepancy in both studies. The hours on the timesheet stayed the same.
+Edits came closer in DivEMT. In QE4PE, words came closer on the [document clock](https://sciencetostartup.com/research/economically-valuable-knowledge-work/demo/). Edits came closer when we added the segment times. Giving each rule half the weight reduced the pooled discrepancy in both studies. The hours on the timesheet stayed the same.
 
-Sarti and colleagues collected the data. I directed the study and reviewed the estimates and figures. OpenAI Codex agents developed the operational analysis, ran the calculations and drafted the report.
+Sarti and colleagues collected the data. I directed the study and reviewed the main DivEMT estimates. OpenAI Codex agents developed the analysis and reconstructed the clocks. They also drafted the report.
 
 [Paper](https://doi.org/10.5281/zenodo.25777078) · [Reproduce the analysis](https://github.com/tirtilaklak/knowledge-work) · [Aggregate results](https://huggingface.co/datasets/muse26/translation-review-time)
 
@@ -44,11 +59,11 @@ Bhosale and colleagues released the benchmark and recordings. I commissioned thi
 
 Suppose two reviewers want different examples of a browser agent doing the same job. On [task 090](https://sciencetostartup.com/research/computer-use/demo/#inspect/090/two), two model names earned full credit. Open either folder and you get the same 95 files.
 
-I counted two examples only when I could point to two distinct episodes. Of 300 WebArena-Pro tasks, 154 have at least one published success. For a second example, 121 tasks qualify by model name and 114 by episode. A pass tells us the benchmark accepted the result. We still need evidence that the agent did what the user asked.
+Two examples here require two distinct episodes. Of 300 WebArena-Pro tasks, 154 have at least one published success. For a second example, 121 tasks qualify by model name and 114 by episode. A pass tells us the benchmark accepted the result. We still need evidence that the agent did what the user asked.
 
-The WebArena-Pro team documented the shared runs. I chose the comparison and verified the code, figures and underlying records. OpenAI Codex agents ran the analysis and drafted the report.
+The WebArena-Pro team documented the shared runs. I chose one-example coverage as the main comparison after seeing preliminary counts. OpenAI Codex agents ran the analysis and drafted the report.
 
-[Paper](https://doi.org/10.5281/zenodo.25735850) · [Reproduce the analysis](https://github.com/tirtilaklak/computer-use) · [Task counts](https://huggingface.co/datasets/muse26/browser-task-coverage) · [Calendar evaluation issue](https://github.com/google-research/android_world/issues/409)
+[Paper](https://doi.org/10.5281/zenodo.25735850) · [Reproduce the analysis](https://github.com/tirtilaklak/computer-use) · [Task counts](https://huggingface.co/datasets/muse26/browser-task-coverage) · [WebArena-Pro question](https://github.com/McGill-NLP/webarena-pro/issues/21)
 
 [Two numbers for the same flight](https://musaeminozdem.com/writing/two-numbers-for-the-same-flight) · [Cite paper 1.0](https://sciencetostartup.com/research/computer-use/citation.bib)
 
