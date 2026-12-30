@@ -4,6 +4,12 @@ I study how to evaluate AI agents when an apparently successful result leaves an
 
 [Research papers and data](https://sciencetostartup.com/research/) · [ORCID](https://orcid.org/0009-0002-9130-9101) · [Semantic Scholar](https://www.semanticscholar.org/author/Musa-Emin-Ozdem/2605993567)
 
+### Reviews by browser curators and physicists
+
+Can you pick two distinct browser runs from a shortlist? Does a lab report explain a discrepancy in the measured frequency? [Review eight browser lists or two masked Ramsey reports](https://sciencetostartup.com/research/tools/field-review/). First-time adult volunteers with relevant experience can choose one study through 31 January 2027 UTC. Sharing is optional.
+
+To check the research independently, [start from the source data](https://sciencetostartup.com/research/tools/field-review/replicate/). The packet leaves out the expected counts. A disagreement is useful too.
+
 ### Which record would you open next?
 
 A curator needs two successful browser runs. A lab needs to decide which model is ahead. [Choose one of the two studies](https://sciencetostartup.com/research/tools/review-study/) and make three decisions. There’s no timer. You get feedback even if you keep your answers private. First-time adult volunteers only, through 31 January 2027 UTC.
