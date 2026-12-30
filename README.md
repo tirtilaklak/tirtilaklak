@@ -2,6 +2,16 @@
 
 I study how to evaluate AI agents when an apparently successful result leaves an important question open.
 
+### [Multi-agent dynamics and calibration](https://sciencetostartup.com/research/multi-agent-calibration/)
+
+A team of AI agents leaves 145 Chemistry questions for review. Only 120 could still be waiting. What happened to the other 25?
+
+I checked the denominators in Wang and colleagues’ [study of multi-agent debate](https://doi.org/10.18653/2026.emnlp-main.830). Across eight subjects, at least 89 of 1,577 final flags concern cases that would already have closed under an earlier stopping rule. The [interactive comparison](https://sciencetostartup.com/research/multi-agent-calibration/demo/) shows how much we can tell without the individual histories.
+
+I directed the study and reviewed the calculations and their interpretation. OpenAI Codex agents developed the analysis, prepared and tested the code, and drafted the report.
+
+[Paper](https://doi.org/10.5281/zenodo.25777504) · [Code](https://github.com/tirtilaklak/multi-agent-calibration) · [Tables](https://huggingface.co/datasets/muse26/debate-review-queues) · [MMLU-Pro contribution](https://github.com/TIGER-AI-Lab/MMLU-Pro/pull/90)
+
 ### [Economically valuable knowledge work](https://sciencetostartup.com/research/economically-valuable-knowledge-work/)
 
 A translator sent back [four sentences without a change](https://musaeminozdem.com/writing/four-sentences-no-changes). The clock recorded 230 seconds. How should a manager divide a known total among documents when the only clues are their lengths and the edits?
