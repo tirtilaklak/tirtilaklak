@@ -2,6 +2,16 @@
 
 I study how to evaluate AI agents when an apparently successful result leaves an important question open.
 
+### [Economically valuable knowledge work](https://sciencetostartup.com/research/economically-valuable-knowledge-work/)
+
+A translator sent back [four sentences without a change](https://musaeminozdem.com/writing/four-sentences-no-changes). The clock recorded 230 seconds. How should a manager divide a known total among documents when the only clues are their lengths and the edits?
+
+I compared both rules with the time recorded in two translation studies. Edits came closer in DivEMT. Words came closer in QE4PE until I changed [which clock to use](https://sciencetostartup.com/research/economically-valuable-knowledge-work/demo/). Giving each rule half the weight reduced the pooled discrepancy in both studies. The hours on the timesheet stayed the same.
+
+Sarti and colleagues collected the data. I directed the study and reviewed the estimates and figures. OpenAI Codex agents developed the operational analysis, ran the calculations and drafted the report.
+
+[Paper](https://doi.org/10.5281/zenodo.25777078) · [Reproduce the analysis](https://github.com/tirtilaklak/knowledge-work) · [Aggregate results](https://huggingface.co/datasets/muse26/translation-review-time)
+
 ### [Multimodal agents](https://sciencetostartup.com/research/multimodal-agents/)
 
 A walker asks for a shoe repair shop instead of a bookshop. By the time the call ends, the walker has closed 72% of the distance to the bookshop and 46% of the distance to the shoe repair shop. [Which destination counts?](https://sciencetostartup.com/research/multimodal-agents/demo/)
