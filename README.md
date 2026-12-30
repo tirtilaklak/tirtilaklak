@@ -4,6 +4,12 @@ I study how to evaluate AI agents when an apparently successful result leaves an
 
 [Research papers and data](https://sciencetostartup.com/research/) · [ORCID](https://orcid.org/0009-0002-9130-9101) · [Semantic Scholar](https://www.semanticscholar.org/author/Musa-Emin-Ozdem/2605993567)
 
+### Which two examples would you show a learner?
+
+You have twenty seconds to choose two browser runs from a list of four. If you select or review examples, [try the Computer Use pilot](https://sciencetostartup.com/research/tools/computer-use/) before reading the results below. You can keep your answers private.
+
+Adults can choose one of [eight voluntary exercises](https://sciencetostartup.com/research/tools/participate/) through 31 January 2027 UTC. [Study plan and withdrawal](https://sciencetostartup.com/research/tools/participate/protocol/) · [Check the eight studies against the original records](https://sciencetostartup.com/research/tools/evidence/)
+
 ### [What a passing score leaves out](https://sciencetostartup.com/research/agent-evaluation/)
 
 A reset test fails just as a switch test starts passing. The count stays at 595. These eight studies ask which records a reviewer needs before making a decision. [Author contributions](https://sciencetostartup.com/research/agent-evaluation/musa-emin-ozdem/) · [Study records](https://sciencetostartup.com/research/agent-evaluation/studies.json)
