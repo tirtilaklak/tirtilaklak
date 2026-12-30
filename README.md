@@ -4,6 +4,10 @@ I study how to evaluate AI agents when an apparently successful result leaves an
 
 [Research papers and data](https://sciencetostartup.com/research/) · [ORCID](https://orcid.org/0009-0002-9130-9101) · [Semantic Scholar](https://www.semanticscholar.org/author/Musa-Emin-Ozdem/2605993567)
 
+### Which record would you open next?
+
+A curator needs two successful browser runs. A lab needs to decide which model is ahead. [Choose one of the two studies](https://sciencetostartup.com/research/tools/review-study/) and make three decisions. There’s no timer. You get feedback even if you keep your answers private. First-time adult volunteers only, through 31 January 2027 UTC.
+
 ### Which two examples would you show a learner?
 
 You have twenty seconds to choose two browser runs from a list of four. If you select or review examples, [try the Computer Use pilot](https://sciencetostartup.com/research/tools/computer-use/) before reading the results below. You can keep your answers private.
